@@ -1,0 +1,12 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; padding: 0; background: #f5f7fb; }
+.app { display: flex; gap: 20px; padding: 20px; }
+.left { width: 320px; }
+.right { flex: 1; background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+.task { padding: 8px 12px; border-radius: 6px; margin-bottom: 8px; color: #fff; }
+.task .time { font-weight: bold; font-size: 14px; }
+.controls { margin-top: 12px; display:flex; gap:8px; }
+.btn { padding:8px 10px; border: none; background: #111827; color:#fff; border-radius:6px; cursor:pointer; }
+.form-row { margin-bottom:8px; display:flex; flex-direction:column; }
+input, select, textarea { padding:8px; border-radius:6px; border:1px solid #ddd; }
+.small { width: 120px; }
